@@ -15,8 +15,10 @@ Most of these are covered by the esp8266 project, but some caused some Google-fu
 * Programmer: "AVRISP mkII"
 
 ## Hardware
-The currently used board is an ESP-07 breakout board as found on [Dealextreme](http://www.dx.com/p/wi-fi-module-esp-07-esp8266-serial-wireless-with-built-in-antenna-adapter-board-for-arduino-rpi-386077#.VlCyPJf7s_t).
+The currently used board is an ESP-07 breakout board as found on [Dealextreme](http://www.dx.com/p/wi-fi-module-esp-07-esp8266-serial-wireless-with-built-in-antenna-adapter-board-for-arduino-rpi-386077#.VlCyPJf7s_t). The voltage regulator supplied with it was soldered to the board. **If you use the regulator, remove the 0 Ohm resistor that is in the centre of the board!**
 To connect the board to a PC, we are using a [PL2303 USB to TTL device]() from Prolific Technology. This cable provides RX and TX at 3.3V, Vcc at 5V and a ground connection to the board.
 
 ## Basic hookup guide
 Following [the esp8226 repository's guide](https://github.com/esp8266/Arduino/blob/master/doc/boards.md#minimal-hardware-setup-for-bootloading-only), our initial testing circuit was the following:
+![ESP8266 basic hookup](https://github.com/dotCID/ESP8266-projects/blob/master/docs/img/ESP8266_basicHookup_schem.png)
+Keep in mind here that R1, R2 and the voltage regulator (part supplied with kit, different than in diagram) are all on our breakout board.
