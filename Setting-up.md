@@ -21,4 +21,4 @@ To connect the board to a PC, we are using a [PL2303 USB to TTL device]() from P
 ## Basic hookup guide
 Following [the esp8226 repository's guide](https://github.com/esp8266/Arduino/blob/master/doc/boards.md#minimal-hardware-setup-for-bootloading-only), our initial testing circuit was the following:
 ![ESP8266 basic hookup](https://github.com/dotCID/ESP8266-projects/blob/master/docs/img/ESP8266_basicHookup_schem.png)
-Keep in mind here that R1, R2 and the voltage regulator (part supplied with kit, different than in diagram) are all on our breakout board.
+Keep in mind here that R1, R2 and the voltage regulator (part supplied with kit, different part number than in diagram) are all on our breakout board.
