@@ -16,8 +16,7 @@ Most of these are covered by the esp8266 project, but some caused some Google-fu
 
 ## Hardware
 The currently used board is an ESP-07 breakout board as found on [Dealextreme](http://www.dx.com/p/wi-fi-module-esp-07-esp8266-serial-wireless-with-built-in-antenna-adapter-board-for-arduino-rpi-386077#.VlCyPJf7s_t).
-To connect the board to a PC, we are using a [PL2303 USB to TTL device]() from Prolific Technology.
+To connect the board to a PC, we are using a [PL2303 USB to TTL device]() from Prolific Technology. This cable provides RX and TX at 3.3V, Vcc at 5V and a ground connection to the board.
 
-## Hookup guide
-Following [the esp8226 repository's guide](https://github.com/esp8266/Arduino/blob/master/doc/boards.md#minimal-hardware-setup-for-bootloading-only), our initial testing circuit was the following (keeping in mind that the GPIO15 and CH_PD resistors are on the breakout board):
-!TODO: INSERT DIAGRAM HERE
+## Basic hookup guide
+Following [the esp8226 repository's guide](https://github.com/esp8266/Arduino/blob/master/doc/boards.md#minimal-hardware-setup-for-bootloading-only), our initial testing circuit was the following:
