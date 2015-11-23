@@ -16,7 +16,18 @@ Most of these are covered by the esp8266 project, but some caused some Google-fu
 
 ## Hardware
 The currently used board is an ESP-07 breakout board as found on [Dealextreme](http://www.dx.com/p/wi-fi-module-esp-07-esp8266-serial-wireless-with-built-in-antenna-adapter-board-for-arduino-rpi-386077#.VlCyPJf7s_t). The voltage regulator supplied with it was soldered to the board. **If you use the regulator, remove the 0 Ohm resistor that is in the centre of the board!**  
-To connect the board to a PC, we are using a [PL2303 USB to TTL device](http://www.dx.com/p/pl2303hx-converter-usb-to-ttl-usb-to-com-cable-module-black-1m-150928#.VlDrsZf7s_s) from Prolific Technology. This cable provides RX and TX at 3.3V, Vcc at 5V and a ground connection to the board.
+To connect the board to a PC, we are using a [PL2303 USB to TTL device](http://www.dx.com/p/pl2303hx-converter-usb-to-ttl-usb-to-com-cable-module-black-1m-150928#.VlDrsZf7s_s) from Prolific Technology. This cable provides RX and TX at 3.3V, Vcc at 5V and a ground connection to the board.  
+
+The pinout of the ESP-07 is as follows (taken from [here](https://github.com/esp8266/Arduino/blob/master/doc/boards.md#minimal-hardware-setup-for-bootloading-and-usage):
+PIN 	Resistor 	Serial Adapter
+VCC 		VCC (3.3V)
+GND 		GND
+TX or GPIO2* 		RX
+RX 		TX
+GPIO0 	PullUp 	DTR
+Reset* 	PullUp 	RTS
+GPIO15* 	PullDown 	
+CH_PD 	PullUp 	
 
 ## Basic hookup guide
 Following [the esp8226 repository's guide](https://github.com/esp8266/Arduino/blob/master/doc/boards.md#minimal-hardware-setup-for-bootloading-only), our initial testing circuit was the following:
