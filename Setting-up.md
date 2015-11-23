@@ -3,16 +3,19 @@ We are programming the board over USB using the [Arduino IDE](http://www.arduino
 We are using this software on Ubuntu Linux 14.04, since our TTL programmer (see below) does not work under Windows versions newer than 7.
 
 ### Arduino programmer settings
-Most of these are covered by the esp8266 project, but some caused some Google-fu to be needed.
-* Board: "Generic ESP8266 Module"
-* Flash mode: "DIO"
-* Flash frequency: "40MHz"
-* Upload using: "Serial"
-* CPU frequency: "80MHz"
-* Flash size: "512K (64K SPIFFS)"
-* Upload speed: "115200"
-* Port: (dependent on your system configuration)
-* Programmer: "AVRISP mkII"
+Most of these are covered by the esp8266 project, but some caused some Google-fu to be needed.  
+
+|Setting | Option used|
+|--------|------------|
+| Board | "Generic ESP8266 Module" |
+| Flash mode| "DIO" |
+| Flash frequency| "40MHz"|
+| Upload using| "Serial" |
+| CPU frequency| "80MHz" |
+| Flash size| "512K (64K SPIFFS)"|
+| Upload speed| "115200" |
+| Port| (dependent on your system configuration)|
+| Programmer| "AVRISP mkII"
 
 ## Hardware
 The currently used board is an ESP-07 breakout board as found on [Dealextreme](http://www.dx.com/p/wi-fi-module-esp-07-esp8266-serial-wireless-with-built-in-antenna-adapter-board-for-arduino-rpi-386077#.VlCyPJf7s_t). The voltage regulator supplied with it was soldered to the board. **If you use the regulator, remove the 0 Ohm resistor that is in the centre of the board!**  
